@@ -1,0 +1,13 @@
+
+# Ignore everything
+*
+
+# But not these files/folders:
+!.gitignore
+!docker-compose.yml
+!.vscode/
+!.env.dev.example
+!wp
+!nginx/
+
+
