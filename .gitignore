@@ -9,5 +9,6 @@
 !.env.dev.example
 !wp
 !nginx/
+!README.md
 
 
